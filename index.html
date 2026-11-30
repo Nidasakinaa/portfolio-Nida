@@ -1,90 +1,875 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nida Sakina Aulia — Software QA & Developer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Outfit"', 'sans-serif'],
+          },
+          colors: {
+            tealMain: '#0d9488',
+            tealDark: '#115e59',
+            tealSoft: '#f0fdfa',
+            surfaceBg: '#fafaf9',
+            inkDark: '#18181b',
+            inkMuted: '#52525b',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #fafaf9;
+      color: #18181b;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .subtle-grid {
+      background-size: 28px 28px;
+      background-image: linear-gradient(to right, rgba(24, 24, 27, 0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(24, 24, 27, 0.04) 1px, transparent 1px);
+    }
+  </style>
 </head>
-<body class="bg-brown-100 pt-20">
-    <!-- Navbar -->
-    <nav class="bg-earth-tone-dark shadow-md p-4 fixed w-full top-0 z-10 transition-all">
-        <div class="container mx-auto flex justify-between items-center bg-earth-tone-dark">
-            <h1 class="text-2xl font-bold text-earth-tone-light">Nidasakinaa</h1>
-            <ul class="flex space-x-4">
-                <li><a href="#about" class="hover:text-earth-tone-accent transition-all text-earth-tone-light">Profile</a></li>
-                <li><a href="#projects" class="hover:text-earth-tone-accent transition-all text-earth-tone-light">Projects</a></li>
-                <li><a href="https://wa.me/083174603834" class="hover:text-earth-tone-accent transition-all text-earth-tone-light">Contact</a></li>
-                <li><a href="#donate" class="bg-yellow-500 text-brown-700 px-4 py-2 rounded-md hover:bg-yellow-600 transition-all">Donate</a></li>
-            </ul>
+
+<body class="antialiased selection:bg-tealMain selection:text-white">
+
+  <!-- Refined Floating Navigation Bar -->
+  <header class="sticky top-4 z-50 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto bg-white/90 backdrop-blur-md border border-zinc-200/90 rounded-full px-4 sm:px-5 h-14 flex items-center justify-between gap-4 shadow-2xs">
+      <!-- Brand Identity -->
+      <a href="#about" class="flex items-center gap-2.5 shrink-0 group">
+        <img src="img/nida.jpg" alt="Nida Sakina Aulia" class="w-8 h-8 rounded-full object-cover ring-2 ring-tealMain/25 bg-zinc-100">
+        <span class="font-display font-bold text-sm sm:text-base tracking-tight text-inkDark group-hover:text-tealMain transition">
+          Nida Sakina<span class="text-tealMain">.</span>
+        </span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 text-[11px] font-bold uppercase tracking-wider text-inkMuted">
+        <a href="#about" class="hover:text-tealMain transition">About</a>
+        <a href="#education" class="hover:text-tealMain transition">Education</a>
+        <a href="#experience" class="hover:text-tealMain transition">Experience</a>
+        <a href="#skills" class="hover:text-tealMain transition">Skills</a>
+        <a href="#projects" class="hover:text-tealMain transition">Projects</a>
+        <a href="#publications" class="hover:text-tealMain transition">Publications</a>
+        <a href="#certifications" class="hover:text-tealMain transition">Certificates</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold px-4 py-2 rounded-full bg-inkDark hover:bg-tealMain text-white transition">
+        <span>Contact</span>
+        <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero / About Section -->
+  <section id="about" class="pt-12 pb-20 md:pt-16 md:pb-24 px-6 subtle-grid border-b border-zinc-200/80">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+      <!-- Left Column: Greeting, Name, Role, Narrative & Topic Pills -->
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-tealSoft border border-teal-200 text-tealDark text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-tealMain animate-pulse"></span>
+          <span>Hello, I'm</span>
         </div>
-    </nav>
 
-
-    <!-- About Section -->
-    <section id="about" class="container mx-auto my-12 p-6 bg-earth-tone-light rounded-md shadow-md transition-all">
-        <h1 class="text-4xl font-extrabold mb-6 text-center text-earth-tone-dark transition-all">About Me</h1>
-        <div class="flex flex-col md:flex-row items-center">
-            <div class="md:w-1/2 text-center md:text-left">
-                <p class="text-earth-tone-dark text-4xl font-bold transition-all">
-                    Nida Sakina Aulia
-                </p>
-                <p class="text-earth-tone-medium text-lg mt-4 leading-relaxed transition-all">
-                    Hi there! I'm Nida Sakina Aulia, a passionate student with a deep interest in web development and technology. 
-                    Take a look at my portfolio to see the exciting projects I've been working on and the skills I've honed.
-                </p>
-            </div>
-            <div class="md:w-1/2 flex justify-center md:justify-end mt-6 md:mt-0">
-                <img src="img/nida.png" alt="Profile Photo" class="w-64 h-64 rounded-full shadow-lg transition-all">
-            </div>
+        <div>
+          <h1 class="text-4xl sm:text-5xl md:text-[3.5rem] font-extrabold text-inkDark leading-[1.08] tracking-tight">
+            Nida Sakina Aulia
+          </h1>
+          <p class="text-base sm:text-lg font-bold text-tealMain mt-2.5">
+            Applied Bachelor in Informatics Engineering | Software QA | Junior Backend & Web Developer
+          </p>
         </div>
-    </section>
 
- 
-    <!-- Projects Section -->
-    <section id="projects" class="container mx-auto my-12 p-6 bg-earth-tone-light rounded-md shadow-md transition-all">
-        <div class="container mx-auto text-center">
-            <h1 class="text-4xl font-extrabold mb-6 text-earth-tone-dark transition-all">Projects</h1>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="bg-white p-4 shadow-md rounded-md transition-all">
-                    <img src="img/hospital.png" alt="Admin Manage Hospital Patient Data" class="mb-4 rounded-md transition-all mx-auto">
-                    <h4 class="font-bold text-earth-tone-dark transition-all">Admin Manage Hospital Patient Data</h4>
-                    <p class="text-earth-tone-dark transition-all">A web application designed for hospital administrators to efficiently manage patient data, including patient records, appointments, and medical history.</p>
+        <p class="text-sm sm:text-[15px] text-inkMuted leading-relaxed bg-white/85 backdrop-blur-xs p-5 rounded-2xl border border-zinc-200/70">
+          Applied Bachelor (D4) graduate in Informatics Engineering from Universitas Logistik dan Bisnis Internasional (ULBI) with internship experience as a backend developer at PT Pos Indonesia in the Operations Control Division using Go, MongoDB, and Heroku, along with research in data modeling and logistics optimization. Experienced in web development, backend engineering, and data processing, while actively growing expertise in software quality assurance (manual UAT/ACL testing and test automation), with a detail-oriented, structured, and collaborative working style.
+        </p>
+
+        <!-- Topic Pills -->
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-inkDark bg-white border border-zinc-200 shadow-2xs">
+            Software Quality Assurance
+          </span>
+          <span class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-inkDark bg-white border border-zinc-200 shadow-2xs">
+            Web & Backend Development
+          </span>
+          <span class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-inkDark bg-white border border-zinc-200 shadow-2xs">
+            Go & Database Systems
+          </span>
+          <span class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-inkDark bg-white border border-zinc-200 shadow-2xs">
+            Data & Analytics
+          </span>
+        </div>
+      </div>
+
+      <!-- Right Column: Modern Bento Photo Card -->
+      <div class="lg:col-span-5 flex flex-col items-center lg:items-end">
+        <div class="w-full max-w-sm bg-white p-3.5 rounded-3xl border border-zinc-200/90 shadow-sm space-y-3.5">
+          <!-- Photo Container -->
+          <div class="relative overflow-hidden rounded-2xl bg-zinc-100 aspect-square">
+            <img src="img/nida.jpg" alt="Nida Sakina Aulia Profile Photo" class="w-full h-full object-cover">
+            <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md text-inkDark px-3 py-1 rounded-full text-[11px] font-bold border border-zinc-200/80 shadow-2xs">
+              Bandung, ID
+            </div>
+          </div>
+
+          <!-- Compact Info Strip -->
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="bg-tealSoft border border-teal-100 rounded-xl p-3">
+              <p class="text-[11px] font-medium text-tealDark">Degree</p>
+              <p class="text-xs font-bold text-inkDark mt-0.5">S.Tr.Kom</p>
+            </div>
+            <div class="bg-zinc-50 border border-zinc-200/70 rounded-xl p-3">
+              <p class="text-[11px] font-medium text-inkMuted">Academic GPA</p>
+              <p class="text-xs font-bold text-inkDark mt-0.5">3.65 / 4.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-20 px-6 bg-white border-b border-zinc-200/80">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-tealMain">Academic Background</span>
+        <h2 class="text-3xl font-extrabold text-inkDark mt-1">Education</h2>
+      </div>
+
+      <div class="bg-surfaceBg rounded-2xl p-6 sm:p-7 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-bold px-3 py-1 rounded-full bg-tealSoft text-tealDark border border-teal-200/70">2022 – 2026</span>
+          <span class="text-xs font-bold text-tealMain">GPA 3.65 / 4.00</span>
+        </div>
+        <div>
+          <h3 class="text-xl font-bold text-inkDark">D4 Informatics Engineering</h3>
+          <p class="text-sm font-semibold text-zinc-700">Universitas Logistik dan Bisnis Internasional (ULBI)</p>
+        </div>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          Relevant coursework in Software Testing & Quality Assurance, Web Development, Database Systems, Data Structures & Algorithms, and Data Mining.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-tealMain">Career Journey</span>
+        <h2 class="text-3xl font-extrabold text-inkDark mt-1">Experience</h2>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Featured Internship Card with Documentation & Certificate -->
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Left Text Details -->
+            <div class="lg:col-span-7 space-y-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-tealSoft text-tealDark border border-teal-200/70">Oct 2025 – Jan 2026</span>
+                <span class="text-xs text-zinc-400 font-semibold">Industry Internship</span>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-inkDark">Backend Developer Intern</h3>
+                <p class="text-sm font-semibold text-tealMain">PT Pos Indonesia (Persero) — Operations Control Division</p>
+              </div>
+              <p class="text-sm text-inkMuted leading-relaxed">
+                Developed and maintained backend services for <strong>MileApp</strong> using <strong>Go (Golang)</strong>, <strong>MongoDB</strong>, and <strong>Heroku</strong>. Collaborated closely with operational teams to validate API workflows, data integrity, and system reliability—building a solid engineering foundation for Software QA testing.
+              </p>
+            </div>
+
+            <!-- Right Documentation & Certificate Thumbnails -->
+            <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+              <button type="button" onclick="openModal('img/pos-doc.jpeg', 'Internship Documentation — PT Pos Indonesia')" class="group text-left bg-surfaceBg p-2 rounded-xl border border-zinc-200/80 hover:border-tealMain transition">
+                <div class="overflow-hidden rounded-lg aspect-[4/3] bg-zinc-100 relative">
+                  <img src="img/pos-doc.jpeg" alt="PT Pos Indonesia Internship Documentation" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span class="absolute bottom-1.5 right-1.5 bg-inkDark/75 text-white p-1 rounded-md">
+                    <i data-lucide="maximize-2" class="w-3 h-3"></i>
+                  </span>
                 </div>
-                <div class="bg-white p-4 shadow-md rounded-md transition-all">
-                    <img src="https://via.placeholder.com/300x200" alt="Aplikasi Pemesanan Alat Catering" class="mb-4 rounded-md transition-all mx-auto">
-                    <h4 class="font-bold text-earth-tone-dark transition-all">Aplikasi Pemesanan Alat Catering</h4>
-                    <p class="text-earth-tone-dark transition-all">An application that allows users to order catering equipment easily, manage bookings, and track orders in real-time.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+                <p class="text-[11px] font-semibold text-inkDark mt-2 px-0.5">Activity Photo</p>
+              </button>
 
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white text-center py-8 transition-all">
-        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
-            <div>
-                <h1 class="text-2xl font-bold transition-all">My Portfolio</h1>
-                <p class="transition-all">Hello! I'm Nida Sakina Aulia, a dedicated student with a keen interest in web development and technology.</p>
+              <button type="button" onclick="openModal('img/pos-cert.png', 'Internship Completion Certificate — PT Pos Indonesia')" class="group text-left bg-surfaceBg p-2 rounded-xl border border-zinc-200/80 hover:border-tealMain transition">
+                <div class="overflow-hidden rounded-lg aspect-[4/3] bg-zinc-100 relative">
+                  <img src="img/pos-cert.png" alt="PT Pos Indonesia Internship Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span class="absolute bottom-1.5 right-1.5 bg-inkDark/75 text-white p-1 rounded-md">
+                    <i data-lucide="maximize-2" class="w-3 h-3"></i>
+                  </span>
+                </div>
+                <p class="text-[11px] font-semibold text-inkDark mt-2 px-0.5">Official Certificate</p>
+              </button>
             </div>
-            <div>
-                <h1 class="text-xl font-bold transition-all">Contact</h1>
-                <p><a href="mailto:nidasakinaaulia@gmail.com" class="hover:text-blue-500 transition-all">nidasakinaaulia@gmail.com</a></p>
-                <p><a href="https://wa.me/6283174603834" class="hover:text-blue-500 transition-all">+62 83174603834</a></p>
-            </div>
-            <div>
-                <h2 class="text-xl font-bold transition-all">Find Me!</h2>
-                <a href="https://instagram.com/Nidaasknna_" class="social-icon text-gray-700 text-2xl hover:text-white transition-all">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="https://github.com/Nidasakinaa" class="social-icon text-gray-700 text-2xl hover:text-white ml-4 transition-all">
-                    <i class="fab fa-github"></i>
-                </a>
-            </div>
+          </div>
         </div>
-        <p class="mt-8 transition-all">&copy; 2024 My Portfolio. All Rights Reserved.</p>
-    </footer>
+
+        <!-- Relevant Mentorship Experience (Matched Size & Grid Layout) -->
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Left Text Details -->
+            <div class="lg:col-span-7 space-y-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold px-3 py-1 rounded-full bg-zinc-100 text-zinc-700">2024</span>
+                <span class="text-xs text-zinc-400 font-semibold">Mentorship & Communication</span>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-inkDark">Student Mentor — MORRIS IF'24</h3>
+                <p class="text-sm font-semibold text-tealMain">Informatics Engineering Department Orientation, ULBI</p>
+              </div>
+              <p class="text-sm text-inkMuted leading-relaxed">
+                Guided incoming freshmen through academic onboarding, demonstrating structured communication, problem-solving, and cross-team coordination skills essential in QA workflows.
+              </p>
+            </div>
+
+            <!-- Right Documentation Thumbnail -->
+            <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button type="button" onclick="openModal('img/mentor.JPG', 'Mentorship Documentation — MORRIS IF 24')" class="group text-left bg-surfaceBg p-2 rounded-xl border border-zinc-200/80 hover:border-tealMain transition">
+                <div class="overflow-hidden rounded-lg aspect-[4/3] bg-zinc-100 relative">
+                  <img src="img/mentor.JPG" alt="MORRIS IF 24 Mentorship Documentation" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                  <span class="absolute bottom-1.5 right-1.5 bg-inkDark/75 text-white p-1 rounded-md">
+                    <i data-lucide="maximize-2" class="w-3 h-3"></i>
+                  </span>
+                </div>
+                <p class="text-[11px] font-semibold text-inkDark mt-2 px-0.5">Activity Photo</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 px-6 bg-white border-y border-zinc-200/80">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-tealMain">Competencies</span>
+        <h2 class="text-3xl font-extrabold text-inkDark mt-1">Skills & Tools</h2>
+        <p class="text-sm text-inkMuted mt-2 max-w-2xl">
+          A clear overview of my technical background, software testing & engineering tools, data skills, and workplace soft skills.
+        </p>
+      </div>
+
+      <!-- Core Technical & QA Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-surfaceBg border border-zinc-200/80 hover:border-teal-300 transition flex flex-col justify-between">
+          <div>
+            <div class="w-8 h-8 rounded-lg bg-tealSoft text-tealMain flex items-center justify-center mb-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-sm text-inkDark mb-1.5">Software QA & Testing</h3>
+            <p class="text-xs text-inkMuted leading-relaxed">
+              Manual testing (UAT, ACL), structured test cases, bug reporting, and automated testing workflows.
+            </p>
+          </div>
+          <p class="text-[11px] font-medium text-inkDark/80 mt-3 pt-2.5 border-t border-zinc-200/70">
+            UAT, ACL, Appium, Node.js, Katalon, Selenium
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-surfaceBg border border-zinc-200/80 hover:border-teal-300 transition flex flex-col justify-between">
+          <div>
+            <div class="w-8 h-8 rounded-lg bg-tealSoft text-tealMain flex items-center justify-center mb-3">
+              <i data-lucide="code-2" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-sm text-inkDark mb-1.5">Programming & Web</h3>
+            <p class="text-xs text-inkMuted leading-relaxed">
+              Backend & frontend web development, object-oriented programming, and application logic.
+            </p>
+          </div>
+          <p class="text-[11px] font-medium text-inkDark/80 mt-3 pt-2.5 border-t border-zinc-200/70">
+            Go (Golang), Java, Python, HTML, CSS, JavaScript, Tailwind CSS
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-surfaceBg border border-zinc-200/80 hover:border-teal-300 transition flex flex-col justify-between">
+          <div>
+            <div class="w-8 h-8 rounded-lg bg-tealSoft text-tealMain flex items-center justify-center mb-3">
+              <i data-lucide="database" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-sm text-inkDark mb-1.5">Database & ERP</h3>
+            <p class="text-xs text-inkMuted leading-relaxed">
+              Relational & non-relational databases, data validation, and enterprise resource fundamentals.
+            </p>
+          </div>
+          <p class="text-[11px] font-medium text-inkDark/80 mt-3 pt-2.5 border-t border-zinc-200/70">
+            MongoDB, MySQL, SAP Overview, SAP ABAP
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-surfaceBg border border-zinc-200/80 hover:border-teal-300 transition flex flex-col justify-between">
+          <div>
+            <div class="w-8 h-8 rounded-lg bg-tealSoft text-tealMain flex items-center justify-center mb-3">
+              <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-sm text-inkDark mb-1.5">Data & Analytics</h3>
+            <p class="text-xs text-inkMuted leading-relaxed">
+              Data preparation, exploratory analysis, and predictive modeling from academic & logistics research.
+            </p>
+          </div>
+          <p class="text-[11px] font-medium text-inkDark/80 mt-3 pt-2.5 border-t border-zinc-200/70">
+            Python (Pandas, ML), Data Modeling, Reporting
+          </p>
+        </div>
+      </div>
+
+      <!-- Tools & Soft Skills Row -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 mt-4">
+        <!-- Tools Used -->
+        <div class="lg:col-span-7 p-5 rounded-2xl bg-surfaceBg border border-zinc-200/80 hover:border-teal-300 transition">
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-tealSoft text-tealMain flex items-center justify-center">
+              <i data-lucide="wrench" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm text-inkDark">Development, Testing, Modeling & Productivity Tools</h3>
+              <p class="text-[11px] text-inkMuted">IDEs, QA & API suites, UML/flow diagramming, version control, and task/design tools</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Visual Studio</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Visual Studio Code</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Android Studio</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Postman</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Katalon</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Selenium</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">StarUML</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">draw.io</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Trello</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Jira</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">GitHub</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Canva</span>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="lg:col-span-5 p-5 rounded-2xl bg-surfaceBg border border-zinc-200/80 hover:border-teal-300 transition">
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-tealSoft text-tealMain flex items-center justify-center">
+              <i data-lucide="users" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm text-inkDark">Soft Skills</h3>
+              <p class="text-[11px] text-inkMuted">How I collaborate, communicate, and solve problems</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Attention to Detail</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Analytical & Critical Thinking</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Structured Documentation</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Team Collaboration</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Clear Communication</span>
+            <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-zinc-200 text-inkDark">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-tealMain">Selected Works</span>
+        <h2 class="text-3xl font-extrabold text-inkDark mt-1">Projects & QA Case Studies</h2>
+        <p class="text-sm text-inkMuted mt-2 max-w-2xl">
+          Backend engineering and software quality assurance projects. Because some live backend instances are no longer hosted, screenshots and repository/documentation links are provided for review.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+
+        <!-- Project 1: MileApp -->
+        <article class="group bg-white rounded-2xl border border-zinc-200/90 hover:border-teal-300 overflow-hidden shadow-2xs hover:shadow-md transition flex flex-col">
+          <div class="relative h-52 w-full overflow-hidden bg-zinc-100 flex items-center justify-center text-zinc-400">
+            <i data-lucide="server" class="w-10 h-10"></i>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-inkDark/80 text-white backdrop-blur-xs">
+              Backend & API QA
+            </span>
+            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-900 border border-amber-300/80">
+              Backend Offline • Repo Ready
+            </span>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-inkDark group-hover:text-tealMain transition">MileApp</h3>
+              <p class="text-xs font-semibold text-tealMain mt-0.5">Role: Backend Developer & API Tester</p>
+              <p class="text-sm text-inkMuted leading-relaxed mt-2.5">
+                Developed backend services and APIs using <strong>Go (Golang)</strong> deployed on <strong>Heroku</strong> during my internship at PT Pos Indonesia, alongside endpoint and response validation using <strong>Postman</strong>.
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t border-zinc-100">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Go (Golang)</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Postman</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Heroku</span>
+              </div>
+
+              <div class="flex items-center justify-end pt-1">
+                <a href="https://github.com/Internship-I/wsmail25" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-tealMain hover:text-tealDark transition">
+                  Repository / Docs
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: KaloriKu -->
+        <article class="group bg-white rounded-2xl border border-zinc-200/90 hover:border-teal-300 overflow-hidden shadow-2xs hover:shadow-md transition flex flex-col">
+          <button type="button" onclick="openModal('img/KaloriKu.png', 'KaloriKu — Backend Architecture & UI Screenshot')" class="relative h-52 w-full overflow-hidden bg-zinc-100 text-left">
+            <img src="img/KaloriKu.png" alt="KaloriKu Project Screenshot" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-inkDark/80 text-white backdrop-blur-xs">
+              Backend Development
+            </span>
+            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-900 border border-amber-300/80">
+              Backend Offline • SS Ready
+            </span>
+          </button>
+
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-inkDark group-hover:text-tealMain transition">KaloriKu</h3>
+              <p class="text-xs font-semibold text-tealMain mt-0.5">Role: Backend Developer</p>
+              <p class="text-sm text-inkMuted leading-relaxed mt-2.5">
+                Built backend logic and APIs for a healthy lifestyle catering platform using <strong>Go (Golang)</strong> and deployed on <strong>Heroku</strong> to support structured data handling and service endpoints.
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t border-zinc-100">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Go (Golang)</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Heroku</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Backend API</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 pt-1">
+                <button type="button" onclick="openModal('img/KaloriKu.png', 'KaloriKu — Backend Architecture & UI Screenshot')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-inkDark hover:text-tealMain transition">
+                  <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                  View Screenshot
+                </button>
+                <a href="https://nidasakinaa.github.io/KaloriKu-FE" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-tealMain hover:text-tealDark transition">
+                  Repository / Docs
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Catering Equipment Rental -->
+        <article class="group bg-white rounded-2xl border border-zinc-200/90 hover:border-teal-300 overflow-hidden shadow-2xs hover:shadow-md transition flex flex-col">
+          <button type="button" onclick="openModal('img/Aplikasi Catering.jpeg', 'Catering Equipment Rental — CodeIgniter 2 Screenshot')" class="relative h-52 w-full overflow-hidden bg-zinc-100 text-left">
+            <img src="img/Aplikasi Catering.jpeg" alt="Catering Equipment Rental Screenshot" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-inkDark/80 text-white backdrop-blur-xs">
+              Backend Development
+            </span>
+            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-900 border border-amber-300/80">
+              Backend Offline • SS Ready
+            </span>
+          </button>
+
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-inkDark group-hover:text-tealMain transition">Catering Equipment Rental System</h3>
+              <p class="text-xs font-semibold text-tealMain mt-0.5">Role: Backend Developer</p>
+              <p class="text-sm text-inkMuted leading-relaxed mt-2.5">
+                Developed backend workflows using <strong>CodeIgniter 2</strong> to manage catering equipment inventory, rental booking states, and administrative data operations.
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t border-zinc-100">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">CodeIgniter 2</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">PHP</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Inventory & Booking</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 pt-1">
+                <button type="button" onclick="openModal('img/Aplikasi Catering.jpeg', 'Catering Equipment Rental — CodeIgniter 2 Screenshot')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-inkDark hover:text-tealMain transition">
+                  <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                  View Screenshot
+                </button>
+                <a href="https://github.com/Nidasakinaa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-tealMain hover:text-tealDark transition">
+                  Repository / Docs
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: MyKantin QA Testing -->
+        <article class="group bg-white rounded-2xl border border-zinc-200/90 hover:border-teal-300 overflow-hidden shadow-2xs hover:shadow-md transition flex flex-col">
+          <div class="relative h-52 w-full overflow-hidden bg-zinc-100 flex items-center justify-center text-zinc-400">
+            <i data-lucide="clipboard-check" class="w-10 h-10"></i>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-tealMain text-white">
+              Manual & Automation QA
+            </span>
+            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/90 text-inkDark border border-zinc-200">
+              Test Artifacts Ready
+            </span>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-inkDark group-hover:text-tealMain transition">MyKantin Website Quality Assurance</h3>
+              <p class="text-xs font-semibold text-tealMain mt-0.5">Role: Software QA Tester</p>
+              <p class="text-sm text-inkMuted leading-relaxed mt-2.5">
+                Performed manual testing and automated web test scripts using <strong>Selenium</strong> and <strong>Katalon</strong>, tracked tasks and issues in <strong>Trello</strong> and <strong>Jira</strong>, and documented test results in <strong>Microsoft Word</strong> and <strong>Excel</strong>.
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t border-zinc-100">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Manual & Automation</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Selenium & Katalon</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Jira & Trello</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Word & Excel</span>
+              </div>
+
+              <div class="flex items-center justify-end pt-1">
+                <a href="https://github.com/Nidasakinaa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-tealMain hover:text-tealDark transition">
+                  Test Docs / Link
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Hospital Patient Management -->
+        <article class="md:col-span-2 group bg-white rounded-2xl border border-zinc-200/90 hover:border-teal-300 overflow-hidden shadow-2xs hover:shadow-md transition flex flex-col md:flex-row">
+          <button type="button" onclick="openModal('img/hospital.png', 'Hospital Patient Management — System Screenshot')" class="relative h-56 md:h-auto md:w-80 shrink-0 overflow-hidden bg-zinc-100 text-left">
+            <img src="img/hospital.png" alt="Hospital Patient Management Screenshot" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-inkDark/80 text-white backdrop-blur-xs">
+              Web Application
+            </span>
+          </button>
+
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="text-xl font-bold text-inkDark group-hover:text-tealMain transition">Hospital Patient Management</h3>
+              <p class="text-xs font-semibold text-tealMain mt-0.5">Web & Admin System</p>
+              <p class="text-sm text-inkMuted leading-relaxed mt-2.5">
+                Web application designed for hospital administrators to manage patient records, appointments, and operational reports securely.
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t border-zinc-100">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Web App</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Patient & Schedule Data</span>
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-surfaceBg border border-zinc-200 text-inkDark">Reporting</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 pt-1">
+                <button type="button" onclick="openModal('img/hospital.png', 'Hospital Patient Management — System Screenshot')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-inkDark hover:text-tealMain transition">
+                  <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                  View Screenshot
+                </button>
+                <a href="https://github.com/Nidasakinaa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-tealMain hover:text-tealDark transition">
+                  Repository / Docs
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications Section -->
+  <section id="publications" class="py-16 px-6 bg-white border-t border-zinc-200/80">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-tealMain">Written Works</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">Publications</h2>
+        <p class="text-sm text-inkMuted mt-1.5">
+          Published book available digitally. Journal manuscripts are currently not yet published.
+        </p>
+      </div>
+
+      <div class="bg-surfaceBg rounded-2xl p-6 sm:p-7 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div class="space-y-2.5 max-w-2xl">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold px-3 py-1 rounded-full bg-tealSoft text-tealDark border border-teal-200/70">
+              Published Book
+            </span>
+            <span class="text-xs font-semibold text-inkMuted">Gramedia E-Books</span>
+          </div>
+
+          <h3 class="text-xl font-bold text-inkDark">
+            Nida Sakina Aulia — Author Profile & Published Book
+          </h3>
+
+          <p class="text-sm text-inkMuted leading-relaxed">
+            Official digital book publication distributed via Gramedia E-Books, showcasing structured writing, clarity of explanation, and ability to communicate ideas to readers.
+          </p>
+        </div>
+
+        <div class="shrink-0">
+          <a
+            href="https://ebooks.gramedia.com/id/buku/penulis/nida-sakina-aulia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-inkDark hover:bg-tealMain text-white text-xs sm:text-sm font-semibold transition"
+          >
+            <span>View on Gramedia</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="py-16 px-6 bg-surfaceBg border-t border-zinc-200/80">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-tealMain">Credentials & Preview</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">Certifications</h2>
+        <p class="text-sm text-inkMuted mt-1.5 max-w-2xl">
+          Technical programming, enterprise system, national competency, and organizational certificates. Click any certificate preview to view full size.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Cert 1: GoLang -->
+        <button
+          type="button"
+          onclick="openModal('img/Golang.jpg', 'Certificate — Go Programming Language (Great Learning)')"
+          class="group text-left bg-white rounded-2xl p-4 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col justify-between gap-3"
+        >
+          <div class="overflow-hidden rounded-xl aspect-[4/3] bg-zinc-100 relative">
+            <img src="img/Golang.jpg" alt="Go Programming Language Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span class="absolute bottom-2 right-2 bg-inkDark/75 text-white p-1.5 rounded-lg">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <div class="space-y-1 px-0.5">
+            <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-tealSoft text-tealDark border border-teal-200/70">
+              Programming
+            </span>
+            <h3 class="font-bold text-sm text-inkDark group-hover:text-tealMain transition">Go Programming Language</h3>
+            <p class="text-xs font-medium text-inkMuted">Great Learning</p>
+          </div>
+        </button>
+
+        <!-- Cert 2: Java -->
+        <button
+          type="button"
+          onclick="openModal('img/java.jpg', 'Certificate — Java Programming Language (Oracle Academy)')"
+          class="group text-left bg-white rounded-2xl p-4 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col justify-between gap-3"
+        >
+          <div class="overflow-hidden rounded-xl aspect-[4/3] bg-zinc-100 relative">
+            <img src="img/java.jpg" alt="Java Programming Language Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span class="absolute bottom-2 right-2 bg-inkDark/75 text-white p-1.5 rounded-lg">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <div class="space-y-1 px-0.5">
+            <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-tealSoft text-tealDark border border-teal-200/70">
+              Programming
+            </span>
+            <h3 class="font-bold text-sm text-inkDark group-hover:text-tealMain transition">Java Programming Language</h3>
+            <p class="text-xs font-medium text-inkMuted">Oracle Academy</p>
+          </div>
+        </button>
+
+        <!-- Cert 3: SAP Overview -->
+        <button
+          type="button"
+          onclick="openModal('img/SAP.jpg', 'Certificate — SAP Overview (Edugate)')"
+          class="group text-left bg-white rounded-2xl p-4 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col justify-between gap-3"
+        >
+          <div class="overflow-hidden rounded-xl aspect-[4/3] bg-zinc-100 relative">
+            <img src="img/SAP.jpg" alt="SAP Overview Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span class="absolute bottom-2 right-2 bg-inkDark/75 text-white p-1.5 rounded-lg">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <div class="space-y-1 px-0.5">
+            <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-700">
+              Enterprise System
+            </span>
+            <h3 class="font-bold text-sm text-inkDark group-hover:text-tealMain transition">SAP Overview</h3>
+            <p class="text-xs font-medium text-inkMuted">Edugate</p>
+          </div>
+        </button>
+
+        <!-- Cert 4: SAP ABAP -->
+        <button
+          type="button"
+          onclick="openModal('img/ABAP.jpg', 'Certificate — SAP ABAP (Edugate)')"
+          class="group text-left bg-white rounded-2xl p-4 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col justify-between gap-3"
+        >
+          <div class="overflow-hidden rounded-xl aspect-[4/3] bg-zinc-100 relative">
+            <img src="img/ABAP.jpg" alt="SAP ABAP Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span class="absolute bottom-2 right-2 bg-inkDark/75 text-white p-1.5 rounded-lg">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <div class="space-y-1 px-0.5">
+            <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-700">
+              Enterprise Development
+            </span>
+            <h3 class="font-bold text-sm text-inkDark group-hover:text-tealMain transition">SAP ABAP</h3>
+            <p class="text-xs font-medium text-inkMuted">Edugate</p>
+          </div>
+        </button>
+
+        <!-- Cert 5: BNSP -->
+        <button
+          type="button"
+          onclick="openModal('img/BNSP.jpg', 'Certificate — First Level Technician (BNSP)')"
+          class="group text-left bg-white rounded-2xl p-4 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col justify-between gap-3"
+        >
+          <div class="overflow-hidden rounded-xl aspect-[4/3] bg-zinc-100 relative">
+            <img src="img/BNSP.jpg" alt="BNSP First Level Technician Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span class="absolute bottom-2 right-2 bg-inkDark/75 text-white p-1.5 rounded-lg">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <div class="space-y-1 px-0.5">
+            <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-tealSoft text-tealDark border border-teal-200/70">
+              National Competency
+            </span>
+            <h3 class="font-bold text-sm text-inkDark group-hover:text-tealMain transition">First Level Technician</h3>
+            <p class="text-xs font-medium text-inkMuted">BNSP</p>
+          </div>
+        </button>
+
+        <!-- Cert 6: Humas HIMATIF '22 -->
+        <button
+          type="button"
+          onclick="openModal('img/Sertfikat%20Himatif%20-%20Nidasakinaa.png', 'Certificate — Humas HIMATIF 22')"
+          class="group text-left bg-white rounded-2xl p-4 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col justify-between gap-3"
+        >
+          <div class="overflow-hidden rounded-xl aspect-[4/3] bg-zinc-100 relative">
+            <img src="img/Sertfikat Himatif - Nidasakinaa.png" alt="Humas HIMATIF 22 Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span class="absolute bottom-2 right-2 bg-inkDark/75 text-white p-1.5 rounded-lg">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <div class="space-y-1 px-0.5">
+            <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-700">
+              Organization & PR
+            </span>
+            <h3 class="font-bold text-sm text-inkDark group-hover:text-tealMain transition">Humas HIMATIF '22</h3>
+            <p class="text-xs font-medium text-inkMuted">HIMATIF ULBI</p>
+          </div>
+        </button>
+
+        <!-- Optional Cert: TOEIC (Without Score Highlight) -->
+        <button
+          type="button"
+          onclick="openModal('img/toeic.jpg', 'Certificate — TOEIC Prediction')"
+          class="group text-left bg-white rounded-2xl p-4 border border-zinc-200/90 hover:border-teal-300 transition shadow-2xs flex flex-col justify-between gap-3"
+        >
+          <div class="overflow-hidden rounded-xl aspect-[4/3] bg-zinc-100 relative">
+            <img src="img/toeic.jpg" alt="TOEIC Certificate" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span class="absolute bottom-2 right-2 bg-inkDark/75 text-white p-1.5 rounded-lg">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <div class="space-y-1 px-0.5">
+            <span class="inline-block text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-700">
+              English Proficiency
+            </span>
+            <h3 class="font-bold text-sm text-inkDark group-hover:text-tealMain transition">TOEIC Test</h3>
+            <p class="text-xs font-medium text-inkMuted">Language Assessment</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="bg-inkDark text-white py-14 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div>
+        <h2 class="text-2xl font-extrabold">Get in Touch</h2>
+        <p class="text-zinc-300 text-sm mt-1">Open to Software QA Engineer roles, collaborations, or technical discussions.</p>
+        <div class="flex flex-wrap gap-4 mt-4 text-sm text-teal-300">
+          <a href="mailto:nidasakinaaulia@gmail.com" class="hover:text-white underline underline-offset-4">nidasakinaaulia@gmail.com</a>
+          <a href="https://wa.me/6283174603834" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-4">+62 831 7460 3834</a>
+          <a href="https://github.com/Nidasakinaa" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-4">GitHub</a>
+          <a href="https://instagram.com/Nidaasknna_" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-4">@Nidaasknna_</a>
+        </div>
+      </div>
+
+      <p class="text-xs text-zinc-400">
+        &copy; 2026 Nida Sakina Aulia. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Documentation, Screenshots & Certificates -->
+  <div id="docModal" class="fixed inset-0 z-50 hidden bg-inkDark/80 backdrop-blur-xs items-center justify-center p-4" onclick="closeModal()">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-4 shadow-2xl space-y-3" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between">
+        <p id="modalCaption" class="text-sm font-bold text-inkDark"></p>
+        <button type="button" onclick="closeModal()" class="p-1.5 rounded-lg hover:bg-zinc-100 text-inkMuted">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <img id="modalImage" src="" alt="Preview" class="w-full max-h-[75vh] object-contain rounded-xl bg-zinc-50">
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    function openModal(src, caption) {
+      document.getElementById('modalImage').src = src;
+      document.getElementById('modalCaption').textContent = caption;
+      const modal = document.getElementById('docModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('docModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        closeModal();
+      }
+    });
+  </script>
 </body>
+
 </html>

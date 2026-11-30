@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nida Sakina Aulia - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif']
+          },
+          colors: {
+            primary: '#1F2937',
+            accent: '#3B82F6',
+            light: '#F9FAFB'
+          }
+        }
+      }
+    }
+  </script> -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+      /* Gradient animation */
+      .animated-gradient {
+        background: linear-gradient(-45deg, #5281ee, #3cbce7, #23a6d5, #2323d5);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+      }
+
+      @keyframes gradientBG {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+  </style>
+</head>
+
+<body class="bg-light text-primary">
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center bg-white px-6 text-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Nida Sakina Aulia</h1>
+      <p class="text-lg md:text-xl text-gray-600 mb-6">Informatics Engineering Student | Web Developer</p>
+      <a href="#about" class="inline-block bg-accent text-white px-6 py-3 rounded-md text-sm font-semibold hover:bg-blue-600 transition">Explore Portfolio</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+    <section id="about" class="container mx-auto my-12 p-6 bg-earth-tone-light rounded-md shadow-md transition-all">
+        <h1 class="text-4xl font-extrabold mb-6 text-center text-earth-tone-dark transition-all">About Me</h1>
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-left">
+                <p class="text-earth-tone-dark text-4xl font-bold transition-all">
+                    Nida Sakina Aulia
+                </p>
+                <p class="text-earth-tone-medium text-lg mt-4 leading-relaxed transition-all">
+                    Hi there! I'm Nida Sakina Aulia, a passionate student with a deep interest in web development and technology. 
+                    Take a look at my portfolio to see the exciting projects I've been working on and the skills I've honed.
+                </p>
+            </div>
+            <div class="md:w-1/2 flex justify-center md:justify-end mt-6 md:mt-0">
+                <img src="img/nida.png" alt="Profile Photo" class="w-64 h-64 rounded-full shadow-lg transition-all">
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Experience</h2>
+        <div class="space-y-8">
+            <!-- Pendidikan -->
+            <details class="bg-gray-100 rounded-md p-6 shadow">
+            <summary class="cursor-pointer font-semibold text-lg flex items-center space-x-2"><span>🎓</span><span>Pendidikan</span></summary>
+            <ul class="mt-4 list-disc list-inside text-gray-700">
+                <li>
+                <strong>Universitas Logistik dan Bisnis Internasional (ULBI)</strong> – D4 Teknik Informatika, 2022 - sekarang<br/>
+                    <strong>IPK:</strong>3.54/4.00<br/>
+                    Telah mempelajari dasar pemrograman, pengembangan web, basis data, struktur data dan algoritma, data mining, serta pengujian perangkat lunak.
+                </li>                
+            </ul>
+            </details>
+
+            <!-- Organisasi -->
+            <details class="bg-gray-100 rounded-md p-6 shadow">
+            <summary class="cursor-pointer font-semibold text-lg flex items-center space-x-2"><span>🤝</span><span>Organisasi</span></summary>
+            <ul class="mt-4 list-disc list-inside text-gray-700">
+                <li><strong>HIMATIF ULBI</strong> – Humas (Manajemen Media Partner Internal & Eksternal), 2023 - sekarang</li>
+                <li><strong>Kuliah Umum ULBI</strong> – Panitia, 2023</li>
+                <li><strong>Yudisium ULBI</strong> – Panitia, 2023</li>
+                <li><strong>MORRIS IF'24</strong> – Mentor Ospek Jurusan, 2024</li>
+            </ul>
+            </details>
+        </div>
+        </div>
+    </section>
+
+  <!-- Skills Section -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-semibold mb-8">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm font-medium text-gray-700">
+        <div class="bg-light p-4 rounded shadow">HTML & CSS</div>
+        <div class="bg-light p-4 rounded shadow">JavaScript</div>
+        <div class="bg-light p-4 rounded shadow">Tailwind CSS</div>
+        <div class="bg-light p-4 rounded shadow">GoLang</div>
+        <!-- <div class="bg-light p-4 rounded shadow">MySQL</div> -->
+        <div class="bg-light p-4 rounded shadow">Git & GitHub</div>
+      </div>
+    </div>
+  </section>
+
+   <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-light px-6">
+        <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+            <img src="img/hospital.png" alt="Hospital Project" class="w-full h-48 object-cover rounded mb-4">
+            <h3 class="text-xl font-semibold mb-2">Hospital Patient Management</h3>
+            <p class="text-gray-600 text-sm">Web app for hospital admin to manage patients, appointments & reports securely.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+            <img src="img/catering.png" alt="Catering App" class="w-full h-48 object-cover rounded mb-4">
+            <h3 class="text-xl font-semibold mb-2">Catering Equipment Booking</h3>
+            <p class="text-gray-600 text-sm">Platform to manage catering tools, inventory, bookings, and admin access.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+            <img src="img/wisata.png" alt="Tourism Project" class="w-full h-48 object-cover rounded mb-4">
+            <h3 class="text-xl font-semibold mb-2">Tourism Trend Forecasting</h3>
+            <p class="text-gray-600 text-sm">Data science project using LSTM & Random Forest for predictive analytics.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 bg-white">
+    <div class="max-w-xl mx-auto text-center">
+      <h2 class="text-2xl font-semibold mb-4">Get in Touch</h2>
+      <p class="text-gray-700 mb-6">Open to freelance, internships, or collaborations. Feel free to reach out via:</p>
+      <div class="space-y-2 text-sm text-gray-800">
+        <p>Email: <a href="mailto:nidasakinaaulia@gmail.com" class="text-accent hover:underline">nidasakinaaulia@gmail.com</a></p>
+        <p>Phone: <a href="https://wa.me/6283174603834" class="text-accent hover:underline">+62 831 7460 3834</a></p>
+        <p>GitHub: <a href="https://github.com/Nidasakinaa" class="text-accent hover:underline">github.com/Nidasakinaa</a></p>
+        <p>Instagram: <a href="https://instagram.com/Nidaasknna_" class="text-accent hover:underline">@Nidaasknna_</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-light border-t py-6 text-center text-sm text-gray-600">
+    &copy; 2025 Nida Sakina Aulia. All rights reserved.
+  </footer>
+
+</body>
+</html>
